@@ -1,0 +1,19 @@
+Họ tên: Nguyễn Hữu Hoàng
+Mã sinh viên: B26DTCN133
+Lớp: CNTT2
+Mã đề: A
+
+
+Câu 1
+Trang HTML có chữ nhưng mất màu vì đường dẫn đến tệp CSS sai. Trình duyệt yêu cầu style.css ở thư mục gốc nên trả về 404, trong khi tệp nằm trong thư mục css.
+Sửa lại:
+<link rel="stylesheet" href="css/style.css">
+Nếu chỉ sửa màu trong Elements, khi tải lại trang màu đã sửa sẽ mất vì thay đổi chỉ có hiệu lực tạm thời. Để lưu lâu dài, sửa tệp css/style.css trong VS Code và lưu lại.
+
+Câu 2: 
+
+Câu 3:
+Chữ A có màu teal, chữ B có màu purple.
+Quy tắc .note có độ ưu tiên cao hơn quy tắc p vì bộ chọn class có specificity cao hơn bộ chọn thẻ.
+Thêm cuối tệp CSS:
+.note { color: navy; }
